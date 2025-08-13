@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register page</title>
+    <link rel="stylesheet" href="fire.css" />
+  </head>
+  <body>
+    <h1>SIGN UP</h1>
+    <div class="login">
+      <form action="login.php" method="POST">
+        <fieldset
+          style="
+            border-radius: 20px;
+            height: 275px;  
+            width: 200px;
+            border-color: black;
+          "
+        >
+          <div>
+            <label for="name">Name :</label><br />
+            <input type="text" placeholder="Name"name="name" id="name" /><br />
+          </div>
+          <br />
+          <div>
+            <label for="mobile">Mobile Number: </label><br />
+            <input type="text" placeholder="Mobile number" name="mobile_number" id="mobile_name"/><br />
+          </div>
+          <br />
+          <div>
+            <label for="email">Email: </label><br />
+            <input type="text" placeholder="xyz@gmail.com" name="email" id="email" /><br />
+            <br />
+          </div>
+          <div>
+            <label for="Password">Password : </label><br />
+            <input
+              type="text"
+              placeholder="Password"
+              id="password"
+              name="passwordd"
+            /><br />
+            <br>
+          </div>
+          <div style="text-align: center; margin-bottom: 20px">
+            <button class="but">Submit</button>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+
+body{
+    background-image: url(/show-us-your-desktop-background-v0-a1i581j41fnd1.webp);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    height: 75vh;
+    background-size: cover;
+}
+.butt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    border-radius: 20px;
+    fo
+}

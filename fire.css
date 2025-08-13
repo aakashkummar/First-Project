@@ -1,0 +1,15 @@
+
+body{
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+    background-color: white;
+    background-image: url(/2dd7d3a41ae63dc89443d7369dd52981.jpg);
+
+}
+.but{
+    justify-content: center;
+}
